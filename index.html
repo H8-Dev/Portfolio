@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heitor Araújo | Portfólio</title>
+    <link rel="stylesheet" media="screen and (min-width: 451px)" href="pcscreen.css">
+    <link rel="stylesheet" media="screen and (max-width: 450px)" href="phscreen.css">
+    <link rel="shortcut icon" href="Log.png" type="image/x-icon">
+    <link href="https://fonts.cdnfonts.com/css/white-rabbit-2" rel="stylesheet">
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <div class="function-box">
+      <label class="switch">
+        <input type="checkbox" id="mode" onchange="Lightmode()">
+        <span class="slider round"></span>
+      </label>
+
+    </div>
+    <main class="">
+        <nav id="menu">
+            <div id="div-hm">
+                <input type="radio" name="menu-btn" id="btn-hm"checked onclick="HomeShow()">
+                <svg class="svg-fill active-fill" id="svg-hm" version="1.1" xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 25.6 25.6" xml:space="preserve"><path class="open_een" d="m22.457 10.763-8.848-8.789c-.458-.455-1.215-.442-1.691.03L2.56 11.341a.4.4 0 0 0 .566.566l9.356-9.336c.164-.162.417-.176.562-.03l8.85 8.79a.38.38 0 0 1 .09.425.39.39 0 0 1-.372.244H6c-.662 0-1.2.538-1.2 1.2v9.622c0 .65.583 1.178 1.3 1.178l3.894-.006h.009c.318 0 .617-.122.842-.347a1.2 1.2 0 0 0 .355-.853l-.002-3.594a1.602 1.602 0 0 1 3.202 0v3.6c0 .662.538 1.2 1.2 1.2h3.986c.67 0 1.214-.51 1.214-1.136V14.8a.4.4 0 0 0-.8 0v8.064c0 .185-.186.336-.414.336H15.6a.4.4 0 0 1-.4-.4v-3.6c0-1.323-1.078-2.4-2.401-2.4a2.404 2.404 0 0 0-2.402 2.401l.003 3.593a.4.4 0 0 1-.4.4h-.003l-3.898.006c-.27 0-.499-.173-.499-.378V13.2c0-.22.18-.4.4-.4h15.612c.498 0 .924-.283 1.112-.739a1.17 1.17 0 0 0-.267-1.298"/><path class="open_een" d="m22.457 10.763-8.848-8.789c-.458-.455-1.215-.442-1.691.03L2.56 11.341a.4.4 0 0 0 .566.566l9.356-9.336c.164-.162.417-.176.562-.03l8.85 8.79a.38.38 0 0 1 .09.425.39.39 0 0 1-.372.244H6c-.662 0-1.2.538-1.2 1.2v9.622c0 .65.583 1.178 1.3 1.178l3.894-.006h.009c.318 0 .617-.122.842-.347a1.2 1.2 0 0 0 .355-.853l-.002-3.594a1.602 1.602 0 0 1 3.202 0v3.6c0 .662.538 1.2 1.2 1.2h3.986c.67 0 1.214-.51 1.214-1.136V14.8a.4.4 0 0 0-.8 0v8.064c0 .185-.186.336-.414.336H15.6a.4.4 0 0 1-.4-.4v-3.6c0-1.323-1.078-2.4-2.401-2.4a2.404 2.404 0 0 0-2.402 2.401l.003 3.593a.4.4 0 0 1-.4.4h-.003l-3.898.006c-.27 0-.499-.173-.499-.378V13.2c0-.22.18-.4.4-.4h15.612c.498 0 .924-.283 1.112-.739a1.17 1.17 0 0 0-.267-1.298"/></svg>
+            </div>
+            <div id="div-prj">
+                <input type="radio" name="menu-btn" id="btn-prj" onclick="ProjectShow()">
+                <svg class="svg-fill" id="svg-prj" width="640" height="640" viewBox="-8.71 0 56.736 56.736" xmlns="http://www.w3.org/2000/svg"><path d="M8.836 53.78a2.96 2.96 0 0 0 2.954 2.956h15.738a2.96 2.96 0 0 0 2.953-2.956v-9.636H8.836Zm2.544-7.093h16.558v2.408H11.38Zm0 4.952h16.558v2.141a.42.42 0 0 1-.41.41H11.786a.42.42 0 0 1-.41-.41ZM19.659 0A19.64 19.64 0 0 0 3.748 31.18l1.073 1.406s1 1.047 1.994 2.315a8.8 8.8 0 0 1 1.807 3.082v4.368h22.052v-4.368a8.85 8.85 0 0 1 1.806-3.082c.993-1.268 2-2.311 2-2.315l1.056-1.359A19.643 19.643 0 0 0 19.659-.003Zm12.92 30.862-.451.517a38 38 0 0 0-1.647 1.954c-1.067 1.449-2.25 2.884-2.35 4.65v1.825h-7.2V27.417a5.446 5.446 0 1 0-2.543 0v12.391h-7.222v-1.825c-.1-1.766-1.284-3.2-2.349-4.65-.329-.42-.656-.814-.952-1.163h.007l-1.136-1.31a17.115 17.115 0 1 1 25.843 0ZM19.66 25.038a2.9 2.9 0 1 1 2.9-2.9 2.9 2.9 0 0 1-2.9 2.9"/></svg>
+            </div>
+            <div id="div-abt">
+                <input type="radio" name="menu-btn" id="btn-abt" onclick="AboutShow()">
+                <svg class="svg-stroke" id="svg-abt" xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div id="div-cnt">
+
+                <input type="radio" name="menu-btn" id="btn-cnt" onclick="ContactShow()">
+                <svg id="svg-cnt" width="640" height="640" viewBox="0 0 19.2 19.2" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><path d="M19.2 0v19.2H0V0zm-9.126 18.606-.009.002-.057.028-.016.003-.011-.003-.057-.028q-.013-.004-.019.004l-.003.008-.014.342.004.016.008.01.083.059.012.003.01-.003.083-.059.01-.013.003-.014-.014-.342q-.003-.013-.014-.014m.212-.09-.01.002-.148.074-.008.008-.002.009.014.344.004.01.006.006.161.074q.015.004.023-.006l.003-.011-.027-.491q-.004-.014-.016-.018m-.572.002a.016.016 0 0 0-.022.005l-.005.011-.027.491q.001.014.014.019l.012-.002.161-.074.008-.006.003-.009.014-.344-.002-.01-.008-.008z"/><path class="svg-fill" d="M6.538 12.663c3.076 3.076 5.926 3.413 6.763 3.444 1.011.037 2.043-.789 2.49-1.634-.712-.835-1.639-1.483-2.654-2.186-.599.598-1.338 1.71-2.321 1.312-.559-.225-1.94-.861-3.146-2.068S5.826 8.944 5.6 8.386c-.398-.985.717-1.725 1.316-2.324-.702-1.032-1.339-1.983-2.173-2.659-.858.448-1.688 1.472-1.65 2.497.031.837.368 3.687 3.445 6.764m6.704 5.043c-1.152-.042-4.417-.494-7.836-3.912-3.418-3.419-3.869-6.683-3.912-7.836-.064-1.757 1.282-3.463 2.836-4.13a1.18 1.18 0 0 1 1.156.127c1.286.938 2.174 2.36 2.936 3.474a1.2 1.2 0 0 1-.142 1.53L7.195 8.046c.252.556.765 1.514 1.605 2.354s1.798 1.353 2.355 1.605l1.084-1.085a1.2 1.2 0 0 1 1.534-.137c1.136.787 2.47 1.662 3.443 2.907a1.18 1.18 0 0 1 .151 1.188c-.67 1.562-2.364 2.893-4.126 2.828"/></g></svg>
+            </div>
+        </nav>
+        <!------------------------------------->
+        <section class="current" id="home">
+            <h1 class="hm-extra">Prazer!! <br>Eu sou o</h1>
+            <h1 class="hm-name">Heitor Araújo de Souza</h1>
+            <h1 class="hm-prof">Desenvolvedor<br>Front-End & Back-End</h1>
+            <h1 class="hm-extra">Conhecimento em <br> <p id="knowledge"></p></h1>
+        </section>
+        <!------------------------------------->
+         <section id="project">
+            <button id="left-btn" onclick="LeftCarousel()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="#c3c3c3"><path d="M320 576c141.4 0 256-114.6 256-256S461.4 64 320 64 64 178.6 64 320s114.6 256 256 256M199 303l80-80c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-39 39H424c13.3 0 24 10.7 24 24s-10.7 24-24 24H273.9l39 39c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-80-80c-9.4-9.4-9.4-24.6 0-33.9z"/></svg></button>
+            <div id="loop">
+              
+            </div>
+            <button id="right-btn" onclick="RightCarousel()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="#c3c3c3"><path d="M320 576c141.4 0 256-114.6 256-256S461.4 64 320 64 64 178.6 64 320s114.6 256 256 256m41-159c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l39-39H216c-13.3 0-24-10.7-24-24s10.7-24 24-24h150.1l-39-39c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l80 80c9.4 9.4 9.4 24.6 0 33.9l-80 80z"/></svg></button>
+        </section> 
+
+        <!---                            
+            <a href="https://github.com/H8-Dev/Display-Mascara" target="_blank"> <img class="prj-ref" src="site/Img/Placeholder-Projects1.png" alt="Projetos Máscara"></a>
+            <p class="desc"></p>
+                            
+            <a href="https://github.com/H8-Dev/Display-Local-Storage" target="_blank"> <img class="prj-ref" src="/Img/Placeholder-Projects2.png" alt="Projeto LocalStorage"></a>
+            <p class="desc"></p>
+        -->
+        
+        <!------------------------------------->
+        <section id="about1">
+            <img src="SobreMim.png" alt="Icon">
+            <p>Ola! Me chamo Heitor Araújo e sempre fui fascinado com tecnologia, desde pequeno venho experimentando e aprofundando meus conhecimentos para expandir minha criatividade. Estou atualmente cursando o 3° Ano do Ensino Médio Técnico no Cotemig durante o turno diurno no Curso de Programação de Computadores.</p>
+            <!---->
+            <div>
+                <svg width="800" height="800" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1" fill="#c3c3c3"><path d="M20.47 2H3.53a1.45 1.45 0 0 0-1.47 1.43v17.14A1.45 1.45 0 0 0 3.53 22h16.94a1.45 1.45 0 0 0 1.47-1.43V3.43A1.45 1.45 0 0 0 20.47 2M8.09 18.74h-3v-9h3ZM6.59 8.48a1.56 1.56 0 1 1 0-3.12 1.57 1.57 0 1 1 0 3.12m12.32 10.26h-3v-4.83c0-1.21-.43-2-1.52-2A1.65 1.65 0 0 0 12.85 13a2 2 0 0 0-.1.73v5h-3v-9h3V11a3 3 0 0 1 2.71-1.5c2 0 3.45 1.29 3.45 4.06Z"/></svg> <span><a href="https://www.linkedin.com/in/heitor-h8/" target="_blank"> Linkedin</a></span> 
+                <!---->
+                <svg width="640" height="640" viewBox="0 -0.4 19.2 19.2" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.764 0a9.199 9.199 0 0 0-2.909 17.93c.464.085.627-.203.627-.446V15.92c-2.57.559-3.112-1.237-3.112-1.237a2.46 2.46 0 0 0-1.022-1.35c-.83-.565.068-.565.068-.565a1.94 1.94 0 0 1 1.406.949 1.966 1.966 0 0 0 2.677.768 1.95 1.95 0 0 1 .565-1.231c-2.044-.232-4.19-1.022-4.19-4.518a3.56 3.56 0 0 1 .944-2.468 3.36 3.36 0 0 1 .09-2.434s.774-.248 2.53.943a8.7 8.7 0 0 1 4.608 0c1.757-1.192 2.525-.944 2.525-.944.338.764.378 1.626.112 2.418a3.56 3.56 0 0 1 .944 2.468c0 3.535-2.152 4.309-4.202 4.518.445.447.674 1.065.627 1.694v2.525c0 .299.163.53.632.44A9.199 9.199 0 0 0 9.763 0" fill="#c3c3c3"/></svg> <span><a href="https://github.com/H8-Dev" target="_blank">GitHub</a></span> 
+                <!---->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" xml:space="preserve" fill="#c3c3c3"><path d="M69.4 0v490h351.2V0zM183 47.1c15.9 0 28.8 12.4 28.8 27.6S199 102.3 183 102.3s-28.8-12.4-28.8-27.6S167 47.1 183 47.1m-80.1 136.1c1.6-36.9 36.6-65.7 80.1-65.7s78.6 28.8 80.1 65.7c0 4.3-2.3 8.2-5.8 9.7-21.8 10.1-47.4 15.6-74.3 15.6-26.4 0-52.1-5.4-74.3-15.6-3.5-2-5.8-5.8-5.8-9.7m266 248.9H121.5c-5.8 0-10.1-4.7-10.1-10.1 0-5.8 4.7-10.1 10.1-10.1h246.9c5.8 0 10.1 4.7 10.1 10.1.5 5.8-4.2 10.1-9.6 10.1m0-71.6H121.5c-5.8 0-10.1-4.7-10.1-10.1 0-5.8 4.7-10.1 10.1-10.1h246.9c5.8 0 10.1 4.7 10.1 10.1.5 5.4-4.2 10.1-9.6 10.1m0-71.9H121.5c-5.8 0-10.1-4.7-10.1-10.1 0-5.8 4.7-10.1 10.1-10.1h246.9c5.8 0 10.1 4.7 10.1 10.1.5 5.4-4.2 10.1-9.6 10.1"/></svg> <span><a href="/arquivos/Currículo Pessoal.pdf" download="Heitor A Curriculo.pdf">Cúrriculo</a></span>
+            </div>
+        </section>
+        <!------------------------------------->
+        <section id="contact">
+            <nav>
+            <form onsubmit="return false" id="contact-form">
+                <input type="text" name="nome" class="in-form" id="nome" placeholder="Nome*">
+                <input type="email" name="email" class="in-form" id="email" placeholder="Email*">
+                <input type="text" name="topic" class="in-form" id="topic" placeholder="Tópico*">
+                <textarea name="message" class="in-form" id="msg" placeholder="Mensagem*"></textarea>
+                <button type="submit" onclick="WipeContact()">Enviar</button>
+            </form>
+            <div id="info">
+                <div class="info-block">
+                    <p>Email</p>
+                    <p>h8.pr0j1@gmail.com </p>
+                </div>
+                <a href="https://www.linkedin.com/in/heitor-h8/" target="_blank">Linkedin<br></a>
+                <div class="info-block">
+                    <p>Número de Contato</p>
+                    <p>+55 (31) 97226-3821</p>
+                </div>
+            </div>
+            </nav>
+        </section>
+    </main>
+    
+
+</body>
+</html>
